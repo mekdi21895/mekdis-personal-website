@@ -1,0 +1,481 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mekdi | Personal Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+    <h2 class="logo">Mekdi.</h2>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-image">
+        <img src="images/meki.webp" alt="Mekdi">
+    </div>
+
+        <div class="home-content">
+            <h1>Hello, I'm <span>Mekdi</span></h1>
+
+            <h2>Software Engineering Student</h2>
+
+            <p>
+                Welcome to my personal website!
+                I'm passionate about technology,
+                creativity, and learning new things.
+                Explore my website to know more about me.
+            </p>
+
+            <a href="about.html" class="btn">Discover More</a>
+        </div>
+
+    </section>
+    <section id="about" class="about">
+  <div class="about-container">
+    
+    <!-- Top Header & Bio -->
+    <div class="about-header">
+      <span class="section-subtitle">GET TO KNOW ME</span>
+      <h2 class="section-title">About Me<span class="dot">.</span></h2>
+      
+      <div class="about-bio">
+        <p>
+          Hello! I'm <span class="highlight">Mekdi</span>, a Software Engineering student who enjoys exploring technology and learning new things. I am interested in creating websites, developing software, and solving problems through programming.
+        </p>
+        <p>
+          I believe every new skill and experience is an opportunity to grow. I enjoy challenging myself, discovering new ideas, and improving my abilities step by step.
+        </p>
+      </div>
+    </div>
+
+    <!-- 3 Feature Cards -->
+    <div class="about-cards">
+      <div class="about-card">
+        <div class="card-icon">💻</div>
+        <h3>My Interests</h3>
+        <p>Technology, programming, web development, and discovering new ideas.</p>
+      </div>
+
+      <div class="about-card">
+        <div class="card-icon">📚</div>
+        <h3>My Hobbies</h3>
+        <p>Reading novels, learning new things, and exploring creative ideas.</p>
+      </div>
+
+      <div class="about-card">
+        <div class="card-icon">🚀</div>
+        <h3>My Goals</h3>
+        <p>To become a skilled software engineer and build useful technology solutions.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- SKILLS SECTION -->
+<section class="skills" id="skills">
+  <div class="skills-content">
+
+    <span class="welcome">MY TECHNICAL BACKGROUND</span>
+    <h1>Skills &amp; Technologies<span class="dot">.</span></h1>
+
+    <p class="skills-intro">
+      My technical skills, programming knowledge, and tools that I am exploring throughout my software engineering journey.
+    </p>
+
+    <div class="skills-grid">
+
+      <!-- Card 01 -->
+      <div class="skill-card">
+        <div class="skill-header">
+       <div class="skill-icon"><i class="fa-solid fa-code"></i></div>   
+ <span class="skill-number">01</span>
+    </div>
+        <h3>Frontend Development</h3>
+        <p>Creating attractive and responsive website interfaces.</p>
+        <div class="skill-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+      </div>
+
+      <!-- Card 02 -->
+
+      <div class="skill-card">
+        <div class="skill-header">
+          <div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <span class="skill-number">02</span>
+        </div>
+        <h3>Programming Languages</h3>
+        <p>Developing programming logic and solving problems.</p>
+        <div class="skill-tags">
+          <span>Java</span>
+          <span>C++</span>
+          <span>PHP</span>
+        </div>
+      </div>
+
+      <!-- Card 03 -->
+      <div class="skill-card">
+        <div class="skill-header">
+          <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+          <span class="skill-number">03</span>
+        </div>
+        <h3>Database Management</h3>
+        <p>Working with databases and organizing information.</p>
+        <div class="skill-tags">
+          <span>MySQL</span>
+          <span>Database Design</span>
+        </div>
+      </div>
+
+      <!-- Card 04 -->
+      <div class="skill-card">
+        <div class="skill-header">
+          <div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+          <span class="skill-number">04</span>
+        </div>
+        <h3>Development Tools</h3>
+        <p>Tools that support my coding and development work.</p>
+        <div class="skill-tags">
+          <span>VS Code</span>
+          <span>Git</span>
+          <span>GitHub</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- PROJECTS SECTION -->
+<section class="projects" id="projects">
+  <div class="projects-content">
+
+    <span class="section-subtitle">MY CREATIVE WORKS</span>
+    <h1 class="section-title">Featured Projects<span class="dot">.</span></h1>
+    <p class="projects-intro">
+      A curated selection of web applications, software engineering projects, and systems work I have built.
+    </p>
+
+    <!-- Filter Buttons (Powered by JS) -->
+    <div class="project-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web Development</button>
+      <button class="filter-btn" data-filter="software">Software Systems</button>
+      <button class="filter-btn" data-filter="os">OS / Lab</button>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="projects-grid">
+
+      <!-- 1. Student Grade Management System -->
+      <div class="project-card" data-category="software">
+        <div class="project-thumb">
+          <span class="thumb-label">Grade Management UI</span>
+        </div>
+        <div class="project-info">
+          <span class="project-cat">SOFTWARE SYSTEMS</span>
+          <h3>Student Grade Management System</h3>
+          <p>A system for recording, calculating, and managing student grades and academic reports efficiently.</p>
+          <div class="project-tags">
+            <span>C++</span>
+            <span>Java</span>
+            <span>File Handling</span>
+          </div>
+          <div class="project-buttons">
+            <a href="#" class="btn-outline">View Code</a>
+            <a href="#" class="btn-gold">Details ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Train Ticket Reservation System -->
+      <div class="project-card" data-category="software">
+        <div class="project-thumb">
+          <span class="thumb-label">Ticket Booking UI</span>
+        </div>
+        <div class="project-info">
+          <span class="project-cat">SOFTWARE SYSTEMS</span>
+          <h3>Train Ticket Reservation System</h3>
+          <p>An application for searching routes, booking train seats, and managing passenger reservations.</p>
+          <div class="project-tags">
+            <span>C++</span>
+            <span>Dsa</span>
+            
+          </div>
+          <div class="project-buttons">
+            <a href="#" class="btn-outline">View Code</a>
+            <a href="#" class="btn-gold">Details ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. E-Shop Marketplace (Web Project -> Live Demo) -->
+      <div class="project-card" data-category="web">
+        <div class="project-thumb">
+          <span class="thumb-label">E-Shop Preview</span>
+        </div>
+        <div class="project-info">
+          <span class="project-cat">WEB DEVELOPMENT</span>
+          <h3>E-Shop Marketplace</h3>
+          <p>A responsive online shopping platform with product listings, shopping cart flow, and clean UI.</p>
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>PHP</span>
+          </div>
+          <div class="project-buttons">
+            <a href="#" class="btn-outline">View Code</a>
+            <a href="#" class="btn-gold">Live Demo ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. OS Installation Project (Hidden initially until View More is clicked) -->
+      <div class="project-card extra-project" data-category="os">
+        <div class="project-thumb">
+          <span class="thumb-label">VirtualBox / OS Setup</span>
+        </div>
+        <div class="project-info">
+          <span class="project-cat">OS / LAB</span>
+          <h3>OS Installation Project</h3>
+          <p>Step-by-step configuration, partitioning, and setup of operating systems in a virtualized environment.</p>
+          <div class="project-tags">
+            <span>VirtualBox</span>
+            <span>Linux / OS</span>
+            <span>System Setup</span>
+          </div>
+          <div class="project-buttons">
+            <a href="#" class="btn-outline">View Report</a>
+            <a href="#" class="btn-gold">Details ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Personal Portfolio Website (Web Project -> Live Demo) -->
+      <div class="project-card extra-project" data-category="web">
+        <div class="project-thumb">
+          <span class="thumb-label">Portfolio Preview</span>
+        </div>
+        <div class="project-info">
+          <span class="project-cat">WEB DEVELOPMENT</span>
+          <h3>Personal Portfolio Website</h3>
+          <p>My custom dark-themed personal website showcasing my skills, projects, and software engineering journey.</p>
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <div class="project-buttons">
+            <a href="#" class="btn-outline">View Code</a>
+            <a href="#home" class="btn-gold">Live Demo ↗</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- View More / Show Less Button -->
+    <div class="view-more-wrap">
+      <button id="viewMoreBtn" class="view-more-btn">View More Projects →</button>
+    </div>
+
+  </div>
+</section>
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+  <div class="contact-content">
+
+    <div class="contact-grid">
+
+      <!-- Left: Glassmorphic Contact Form (like ll.jpg) -->
+      <div class="contact-form-card">
+        <span class="contact-subtitle">CONTACT US</span>
+        <h2 class="contact-title">Get In Touch<span class="dot">.</span></h2>
+
+        <form id="contactForm" class="contact-form" action="processcontact.php" method="POST" novalidate>
+          <div class="form-group">
+            <label for="senderName">Name</label>
+            <input type="text" id="senderName" name="name" placeholder="Your Name...">
+            <small class="error-msg" id="nameError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="senderEmail">Email</label>
+            <input type="email" id="senderEmail" name="email" placeholder="example@yourmail.com">
+            <small class="error-msg" id="emailError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="senderSubject">Subject</label>
+            <input type="text" id="senderSubject" name="subject" placeholder="Title...">
+            <small class="error-msg" id="subjectError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="senderMessage">Message</label>
+            <textarea id="senderMessage" name="message" rows="4" placeholder="Type Here..."></textarea>
+            <small class="error-msg" id="messageError"></small>
+          </div>
+
+          <button type="submit" class="contact-submit-btn">Send Now</button>
+          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+    
+      <div class="contact-info-side">
+        <p class="contact-intro-text">
+          Have a project idea, collaboration opportunity, or question? Feel free to reach out using the form or any of the direct channels below.
+        </p>
+
+        <div class="contact-info-grid">
+
+          <!-- Phone -->
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </div>
+            <h4>Phone Number</h4>
+            <span>+251 905441276</span>
+          </div>
+
+          <!-- Email -->
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+            </div>
+            <h4>Email Address</h4>
+            <span>mekdesteshager61@gmail.com</span>
+          </div>
+
+          <!-- Telegram / Chat -->
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+            </div>
+            <h4>Telegram</h4>
+            <span>@makia21</span>
+          </div>
+
+          <!-- Location -->
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <h4>Location</h4>
+            <span>Ethiopia</span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+   <!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-grid">
+
+      <!-- Left: Brand & Socials -->
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">Mekdi<span class="dot">.</span></a>
+        <p class="footer-bio">
+          Software engineering student building clean, responsive web applications and practical software solutions.
+        </p>
+        <div class="footer-socials">
+          <a href="#" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect x="2" y="9" width="4" height="12"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Middle: Quick Links -->
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Right: Get In Touch -->
+      <div class="footer-contact">
+        <h4>Get In Touch</h4>
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Ethiopia</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>+251 905441276</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>mekdesteshager61@gmail.com</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Mekdi<span class="dot">.</span> All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+          
+
+    <script src="script.js"></script>
+
+</body>
+</html>
